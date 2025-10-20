@@ -1,0 +1,10 @@
+  /home/aml/Repos/intro_python/ch3:
+  drwxr-xr-x 2 aml users 4096 Sep 19 07:42 .
+  drwxr-xr-x 6 aml users 4096 Sep 17 21:25 ..
+C -rw-r--r-- 1 aml users  638 Sep 19 20:12 bisection_cube_root.py
+  -rw-r--r-- 1 aml users  408 Sep 19 07:42 bisection_sqr_root.py
+  -rw-r--r-- 1 aml users  265 Sep 17 21:29 cube_root.py
+  -rw-r--r-- 1 aml users  511 Sep 18 20:47 exhaustive_prime.py
+  -rw-r--r-- 1 aml users  364 Sep 18 21:09 exhaustive_sqr_root.py
+  -rw-r--r-- 1 aml users   98 Sep 17 21:36 max_val.py
+  -rw-r--r-- 1 aml users  504 Sep 18 20:57 root_pwr.py

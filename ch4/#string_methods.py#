@@ -1,0 +1,15 @@
+def find_last(s, sub):
+    """s and sub are non-empty strings
+    Returns the index of the last occurence of sub in s.
+    Returns None if sub does not occur in s"""
+    def find_string_bounds():
+        return 0, len(s - 1)
+    low, high = find_string_bounds()
+
+    return bisection_solve( ,
+                            lambda s, sub : s.find(sub),
+                            epsilon=0,
+                            low=low,
+                            high=high)
+    
+

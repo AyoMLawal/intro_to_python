@@ -1,0 +1,39 @@
+Algorithms:
+1. Steps to follow
+2. Control Flow
+3. Criteria for Stopping
+
+Types of Computers
+1. Fixed Program Computers (Calculator)
+2. Stored Program Computers (Modern Computers)
+
+Basic Computer Architecture
+1. Memory
+2. Arithmetic Logic Unit + Control Unit
+3. Input + Output
+
+Primitives
+1. The 6 commands to create a Turing Complete Machine
+2. If you can complute anything on on Turing Complete Machine, you can do it on any other Turing Complete Machine.
+
+English
+1. Primitives: Words
+2. Syntax, Static-Semantics, Semantics
+   syntax(Cat dog boy) = noun noun noun = not valid
+   syntax(I are hugry) = nown verb nown = valid
+   static-semantics(I are hungry) = pronoun(singular) verb(plural) adjective = not valid
+   static-semantics(I am hungry) = pronoun(singular) verb(singular) adjective = valid
+   sematntics(I am hungry) = get that boi a sandmi
+
+Programs:
+1. are a series of definitions and commands
+2. definitions are evaluated
+3. commands are executed
+
+Objects:
+1. Everything in python is an object
+2. All objects in python have types
+3. Scalar objects are atomic (can't be subdivided)
+   1. int, float, bool, NoneType
+
+
